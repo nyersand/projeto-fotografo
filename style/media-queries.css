@@ -28,7 +28,13 @@
     }
 
     .content3 input[type="email"] {
-        width: 90%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .content3 button{
+        width: 20rem;
     }
 }
 
